@@ -1,72 +1,89 @@
 # Terms-of-Service-Moderation-The-Purple-
 
-📜 Conditions d'utilisation de la modération — The Purple
-Règlement interne de l'équipe de modération
+📜 RÈGLEMENT OFFICIEL DU STAFF — THE PURPLE
+Version
+2.0
+ 
+Conforme
+aux
+règles
+Discord
 
-En intégrant l'équipe de modération de The Purple, chaque membre du Staff s'engage à respecter les conditions suivantes. Ce règlement s'applique à l'ensemble du Staff, indépendamment de son ancienneté ou de son grade.
+Article 1 — Respect des règles Discord
+Chaque membre du Staff doit impérativement respecter :
 
-Article 1 — Comportement professionnel
-Faire preuve de respect, de maturité et de professionnalisme.
+Les Conditions d'utilisation de Discord.
 
-Rester impartial en toutes circonstances.
+Les Règles communautaires de Discord.
 
-Ne tolérer aucun favoritisme, abus de pouvoir ou règlement de comptes personnel.
+Les politiques de sécurité et de confidentialité de Discord.
 
-Représenter dignement The Purple, aussi bien à l'intérieur qu'à l'extérieur du serveur.
+Les lois et réglementations applicables.
 
-Éviter les provocations, les conflits inutiles et les comportements toxiques.
+Aucun membre du Staff ne peut justifier une infraction aux règles de Discord par une décision de la Direction ou de la Fondation.
 
-Article 2 — Utilisation des permissions
-Les permissions de modération sont exclusivement destinées au bon fonctionnement du serveur.
+Article 2 — Comportements strictement interdits
+Il est formellement interdit aux membres du Staff de :
 
-Il est strictement interdit de :
+Pratiquer ou encourager le harcèlement, l'intimidation ou les menaces.
 
-Sanctionner un membre sans motif valable.
+Tenir des propos haineux, discriminatoires ou incitant à la violence.
 
-Utiliser ses permissions à des fins personnelles.
+Divulguer des informations personnelles sans autorisation (doxxing).
 
-Modifier ou supprimer des éléments du serveur sans autorisation.
+Diffuser du contenu sexuellement explicite impliquant des mineurs.
 
-Contourner les systèmes de sécurité.
+Encourager le suicide ou l'automutilation.
 
-Partager son compte Discord ou donner accès à ses permissions à un tiers.
+Diffuser des contenus violents ou choquants interdits par Discord.
 
-Utiliser les commandes de modération abusivement.
+Participer à des raids, du spam ou des opérations de perturbation.
 
-Article 3 — Application des sanctions
-Toute sanction doit être justifiée et proportionnelle à l'infraction commise.
+Utiliser des logiciels malveillants, pratiquer le phishing ou tenter de compromettre des comptes.
 
-Les preuves doivent être conservées dans les espaces prévus à cet effet.
+Participer à des arnaques ou activités frauduleuses.
 
-Chaque sanction doit être accompagnée d'un motif clair.
+Contourner une sanction imposée par Discord.
 
-Toute situation complexe doit être remontée à un supérieur hiérarchique.
+Enfreindre les droits d'auteur ou les droits de propriété intellectuelle.
 
-Un membre du Staff impliqué personnellement dans un conflit doit confier son traitement à un autre modérateur.
+Article 3 — Utilisation des permissions
+Les permissions attribuées au Staff doivent uniquement servir à assurer la sécurité et le bon fonctionnement de The Purple.
 
-Toute contestation de sanction doit être examinée de manière impartiale.
+Tout abus de permissions, sanction injustifiée, suppression abusive de contenu ou utilisation des outils à des fins personnelles est interdit.
 
-Article 4 — Confidentialité
-Les informations internes au Staff sont strictement confidentielles.
+Article 4 — Modération et sanctions
+Chaque intervention doit respecter les principes suivants :
 
-Cela comprend notamment :
+Proportionnalité de la sanction.
 
-Les conversations internes.
+Impartialité du modérateur.
 
-Les réunions du Staff.
+Justification claire de chaque décision.
 
-Les dossiers de sanctions.
+Conservation des preuves nécessaires.
 
-Les signalements et les preuves.
+Respect des procédures internes.
 
-Les décisions de la Direction et de la Fondation.
+Les violations graves des règles Discord doivent être signalées via les outils officiels de Discord lorsque cela est nécessaire.
 
-Les projets internes non annoncés publiquement.
+Article 5 — Confidentialité et protection des données
+Les membres du Staff doivent protéger les informations auxquelles ils ont accès.
 
-Toute divulgation non autorisée pourra entraîner une exclusion définitive du Staff. Cette confidentialité ne doit toutefois pas empêcher le signalement légitime d'un comportement dangereux ou illégal.
+Il est interdit de :
 
-Article 5 — Respect de la hiérarchie
-Chaque membre du Staff doit respecter la structure hiérarchique de The Purple.
+Divulguer les informations personnelles des utilisateurs.
+
+Partager les dossiers internes sans autorisation.
+
+Diffuser des captures d'écran privées dans un contexte non autorisé.
+
+Exploiter les informations obtenues grâce aux permissions de modération.
+
+Collecter ou conserver inutilement des données personnelles.
+
+Article 6 — Respect de la hiérarchie
+La hiérarchie de The Purple doit être respectée par tous les membres :
 
 Fondation
 
@@ -78,75 +95,80 @@ Modération confirmée
 
 Modération
 
-Les désaccords concernant une décision hiérarchique doivent être exprimés dans les espaces internes appropriés, de manière respectueuse.
+La hiérarchie interne ne donne aucun droit de contourner les règles de Discord.
 
-Aucun grade ne dispense son titulaire de respecter le règlement.
+Article 7 — Activité et implication
+Chaque membre doit :
 
-Article 6 — Activité et disponibilité
-Participer régulièrement à la modération du serveur.
+Assurer une présence régulière.
 
-Prévenir la hiérarchie en cas d'absence prolongée.
+Prévenir en cas d'absence prolongée.
 
 Participer aux réunions obligatoires dans la mesure du possible.
 
-Assurer un suivi des signalements et des interventions.
+Suivre les signalements.
 
-Communiquer avec les autres membres du Staff.
+Collaborer avec les autres membres du Staff.
 
-La vie personnelle, la santé et les obligations professionnelles ou scolaires restent prioritaires.
-
-Article 7 — Cohésion de l'équipe
-Respecter ses collègues, quel que soit leur grade.
-
-Favoriser l'entraide et la communication.
-
-Ne pas créer de tensions ou de divisions internes.
-
-Ne pas discréditer publiquement un autre membre du Staff.
-
-Signaler tout comportement problématique à la hiérarchie.
-
-Article 8 — Sécurité du serveur
-Chaque membre du Staff s'engage à protéger l'intégrité de The Purple.
+Article 8 — Sécurité des comptes
+Chaque membre doit :
 
 Activer l'authentification à deux facteurs.
 
-Signaler toute activité suspecte.
+Protéger ses identifiants.
 
-Ne jamais partager ses identifiants, mots de passe ou tokens.
+Ne jamais communiquer son token Discord.
 
-Respecter les procédures de sécurité internes.
+Signaler toute tentative de piratage.
 
-Respecter les Conditions d'utilisation et les Règles communautaires de Discord.
+Ne jamais utiliser de self-bot ou de compte automatisé non autorisé.
 
-Article 9 — Sanctions disciplinaires internes
-Tout manquement au présent règlement pourra entraîner les mesures suivantes, selon sa gravité :
+Article 9 — Sanctions internes
+Tout manquement au règlement pourra entraîner :
 
-Rappel à l'ordre.
+Un rappel à l'ordre.
 
-Avertissement interne.
+Un avertissement officiel.
 
-Convocation hiérarchique.
+Une convocation disciplinaire.
 
-Suspension temporaire des permissions.
+Une suspension temporaire.
 
-Rétrogradation.
+Une rétrogradation.
 
-Exclusion définitive du Staff.
+Une exclusion définitive du Staff.
 
-Bannissement du serveur en cas de faute grave justifiant cette mesure.
+La gravité des faits, leur répétition et les circonstances seront prises en compte.
 
-Article 10 — Modification du règlement
-La Fondation se réserve le droit de modifier ou de compléter le présent règlement afin de garantir le bon fonctionnement de The Purple.
+Article 10 — Autorité des règles Discord
+Article fondamental
+Les règles internes de The Purple ne peuvent en aucun cas remplacer, contourner ou annuler les Conditions d'utilisation de Discord.
 
-Toute modification importante sera communiquée à l'ensemble du Staff.
+En cas de contradiction, les règles et politiques applicables de Discord prévalent sur le règlement interne.
 
-Article 11 — Acceptation des conditions
-En intégrant ou en conservant ses fonctions au sein de l'équipe de modération, chaque membre reconnaît avoir pris connaissance du présent règlement et s'engage à le respecter.
+La Fondation conserve la possibilité d'adopter des règles internes plus strictes, dans la mesure où celles-ci restent compatibles avec les politiques de Discord et les lois applicables.
 
-Être membre du Staff est une responsabilité, et non un privilège. La confiance, le respect, l'impartialité et l'intégrité constituent les valeurs fondamentales de notre équipe.
+Article 11 — Acceptation du règlement
+Tout membre intégrant le Staff de The Purple reconnaît :
 
-💜 La Fondation — The Purple
+Avoir pris connaissance du présent règlement.
 
-Règlement interne • Version 1.0
+Accepter les obligations qui y figurent.
 
+S'engager à respecter les Conditions d'utilisation de Discord.
+
+Accepter les éventuelles sanctions internes en cas de manquement.
+
+💜 FONDATION — THE PURPLE
+
+L'autorité implique des responsabilités. La confiance se mérite, le respect est obligatoire et l'exemplarité est indispensable.
+
+Références officielles :
+
+Discord — Terms of Service
+
+Discord — Community Guidelines
+
+Discord — Developing Server Rules
+
+Document interne de The Purple. Ce règlement complète les politiques de Discord sans se substituer à celles-ci.
